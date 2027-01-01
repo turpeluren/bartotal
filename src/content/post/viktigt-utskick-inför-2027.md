@@ -22,10 +22,10 @@ Ta gott emot Bar Totals officiella inne- och utelista inför 2027! \
 * gå i kyrkan men inte vara kristen
 * allt med 80-tal (färg som känns fel, form som känns fel, mis-match osv.)
 * att äga bil
-* louboutins KATE
+* Louboutin Kate
 * Karibien
 * uppvikt krage (sportläge)
-* Röka två cigg
+* röka två cigg
 * ordentliga finstrumpor
 * cleavage (fortsatt inne)
 * ovårdat hår
@@ -33,14 +33,14 @@ Ta gott emot Bar Totals officiella inne- och utelista inför 2027! \
 * tweed
 * Kavlis amerikanska hamburgardressing
 * dubstep
-* Paté
+* paté
 * rosetter
 * cykelhjälm
 * fiske
 * kulturfrågan konstrapunkt
 * youtube
-* Brunetter
-* Inneskor
+* brunetter
+* inneskor
 * DN
 
 **UTE**
@@ -59,14 +59,14 @@ Ta gott emot Bar Totals officiella inne- och utelista inför 2027! \
 * Japan
 * 67
 * veganism/vegetarianism
-* Ai
+* ai
 * Carl-Oscar Bolin
 * Berlin
 * loafers
 * Christoffer garplin
 * tatueringar
-* Skaffa hund
-* Glasögon
+* skaffa hund
+* glasögon
 * Dolomiterna
 * dansk-svensk gårdshund
 * SvD
