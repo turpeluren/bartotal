@@ -17,7 +17,8 @@ Ta gott emot Bar Totals officiella inne- och utelista inför 2027! \
 \
 **INNE**
 
-* narr-estetik
+* äggformat
+* narrestetik
 * gå i kyrkan men inte vara kristen
 * allt med 80-tal (färg som känns fel, form som känns fel, mis-match osv.)
 * att äga bil
@@ -31,7 +32,6 @@ Ta gott emot Bar Totals officiella inne- och utelista inför 2027! \
 * läsa böcker (gärna på bibliotek)
 * tweed
 * Kavlis amerikanska hamburgardressing
-* äggformat
 * dubstep
 * Paté
 * rosetter
